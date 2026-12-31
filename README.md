@@ -1,5 +1,7 @@
 # BTS 香港场选票台 · V3.2 轻量版
 
+[项目交接与优化路线（接手开发前请先读）](./HANDOFF.md)
+
 [在线使用](https://1910176.github.io/bts-hk-ticket-desk/) · [下载完整站点 ZIP](https://github.com/1910176/bts-hk-ticket-desk/archive/refs/heads/main.zip)
 
 地图上单选一个分区，点击「查看区域详情」，可查看排数与价格散点图、各场次最优选择边界、区内推荐和三场比价。可多选区号合并筛选。5,865 条原表报价，不代表实时库存。
